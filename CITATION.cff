@@ -9,7 +9,7 @@ authors:
   - family-names: Hussain
     given-names: Muzammal
     orcid: "https://orcid.org/0009-0001-2570-5686"
-repository-code: "https://github.com/MHKhan50/agent-memory-integrity-benchmark"
+repository-code: "https://github.com/MHKhan50/agent-memory-poisoning-defences"
 license: MIT
 keywords:
   - agentic AI

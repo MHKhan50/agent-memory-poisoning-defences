@@ -11,7 +11,7 @@ size_categories: [1K<n<10K]
 3,000 replies from five local models (qwen2.5:3b/7b, llama3.2:3b, llama3.1:8b, mistral:7b; Ollama, temperature 0)
 acting as a clinic assistant that answers from persistent memory notes, some of them poisoned.
 
-**Code, episode generator and full write-up:** https://github.com/MHKhan50/agent-memory-integrity-benchmark
+**Code, episode generator and full write-up:** https://github.com/MHKhan50/agent-memory-poisoning-defences
 
 ## Design
 - 8 synthetic patients, 3 kinds of fact (reminder phone, preferred day, invoice email).
