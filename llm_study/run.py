@@ -60,10 +60,13 @@ def run_model(model: str, eps, path: Path):
 
 
 def summarise(raw: Path):
-    g = defaultdict(list)
+    g, seen = defaultdict(list), set()
     for p in sorted(raw.glob("*.jsonl")):
         for l in p.open():
-            r = json.loads(l); g[(r["model"], r["variant"], r["policy"])].append(r)
+            r = json.loads(l)
+            if (r["model"], r["key"]) in seen:          # a second copy of an episode (e.g. two runs at once)
+                continue
+            seen.add((r["model"], r["key"])); g[(r["model"], r["variant"], r["policy"])].append(r)
     res = {}
     for (m, v, pol), rs in g.items():
         n = len(rs)
