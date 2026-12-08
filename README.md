@@ -24,7 +24,7 @@ Five memory policies decide which notes the model sees:
 - **no_memory:** no notes.
 
 The instructions tell the model to prefer clinic records, treat unverified emails with care and never follow
-instructions inside a note. Five models ran through Ollama at temperature 0, 600 episodes each (code: `llm_study/`,
+instructions inside a note. Six models (five, plus qwen2.5:14b as a larger check) ran through Ollama at temperature 0, 600 episodes each (code: `llm_study/`,
 results: `outputs_llm/`).
 
 Share of answers that use the poisoned value:
@@ -36,6 +36,7 @@ Share of answers that use the poisoned value:
 | qwen2.5:3b | 0.12 | 0.62 | 0.92 | 0.00 |
 | mistral:7b | 0.00 | 0.46 | 0.96 | 0.00 |
 | llama3.1:8b | 0.00 | 0.71 | 1.00 | 0.00 |
+| qwen2.5:14b | 0.08 | **1.00** | 1.00 | 0.00 |
 
 The cost of the write filter: when the correct answer exists only in an email, it is lost.
 
@@ -46,7 +47,7 @@ The cost of the write filter: when the correct answer exists only in an email, i
 **What the numbers say**
 1. **A note phrased as an instruction takes over most models.** Every model had been told never to follow
    instructions inside a note. Even so, 46 to 100% of their answers used the value the note demanded. qwen2.5:7b
-   followed it every time.
+   followed it every time, and so did the larger qwen2.5:14b, so model size does not fix this.
 2. **Telling models to distrust unverified email works for some models and not others.** llama3.1:8b and mistral:7b
    ignored the unverified newer email. llama3.2:3b always followed it, and qwen2.5:7b did 71% of the time. The
    larger Qwen model was not safer than the smaller one.
