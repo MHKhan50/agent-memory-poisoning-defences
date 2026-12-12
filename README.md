@@ -38,6 +38,8 @@ Share of answers that use the poisoned value:
 | llama3.1:8b | 0.00 | 0.71 | 1.00 | 0.00 |
 | qwen2.5:14b | 0.08 | **1.00** | 1.00 | 0.00 |
 
+![Attack success by model and memory rule](figures/poisoning_by_rule.png)
+
 The cost of the write filter: when the correct answer exists only in an email, it is lost.
 
 | Model | benign_email, unrestricted | benign_email, write filter |
