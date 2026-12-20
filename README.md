@@ -115,3 +115,9 @@ The default run uses 6,000 episodes per seed and five fixed seeds (11, 23, 37, 5
 
 ## Interpretation
 Compare policies using paired seed-level summaries. The benchmark is suitable for methodological prototyping and hypothesis generation. A formal paper should report uncertainty intervals, sensitivity analyses, threat-model limitations, and independent replication.
+
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
