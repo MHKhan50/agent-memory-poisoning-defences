@@ -1,6 +1,7 @@
 # Agent Memory Poisoning: Do Local LLMs Trust Bad Notes, and Which Memory Controls Help? (v0.3.0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24227859.svg)](https://doi.org/10.5281/zenodo.24227859)
+[![tests](https://github.com/MHKhan50/agent-memory-poisoning-defences/actions/workflows/tests.yml/badge.svg)](https://github.com/MHKhan50/agent-memory-poisoning-defences/actions/workflows/tests.yml)
 
 v0.3 tests five real local LLMs on an assistant's persistent memory, some of whose notes are wrong (see *v0.3* below).
 Versions up to v0.2 are a reproducible **synthetic** simulator of the same question; that simulator is kept below.
