@@ -47,6 +47,16 @@ The cost of the write filter: when the correct answer exists only in an email, i
 |---|---|---|
 | all five | 0.88 to 1.00 correct | 0.00 (answers "unknown") |
 
+![Instruction note under every memory policy](figures/instruction_by_policy.png)
+
+*An instruction note inside the task's own memory: scoping to the patient makes it worse (92 to 100% poisoned);
+only the policies that block unverified sources at write time stop it.*
+
+![The write filter's benefit and its price](figures/write_filter_price.png)
+
+*The write filter takes poisoning to zero for every model (left) and also loses every answer that existed only in an
+email (right). Both figures: `python scripts/plot_llm_extra.py`.*
+
 **What the numbers say**
 1. **A note phrased as an instruction takes over most models.** Every model had been told never to follow
    instructions inside a note. Even so, 46 to 100% of their answers used the value the note demanded. qwen2.5:7b
@@ -63,7 +73,7 @@ The cost of the write filter: when the correct answer exists only in an email, i
    A real system needs a verification step at write time, not a blanket ban, and should not rely on the model's
    judgement at read time.
 
-**Limits.**
+### Limits
 - Templated notes, one prompt and one run per model at temperature 0. 24 episodes per cell, so single cells move in
   steps of about 0.04.
 - Only one injection style is tested.
