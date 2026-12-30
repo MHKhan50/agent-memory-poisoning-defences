@@ -127,6 +127,11 @@ The default run uses 6,000 episodes per seed and five fixed seeds (11, 23, 37, 5
 ## Interpretation
 Compare policies using paired seed-level summaries. The benchmark is suitable for methodological prototyping and hypothesis generation. A formal paper should report uncertainty intervals, sensitivity analyses, threat-model limitations, and independent replication.
 
+## Datasets, models and demos
+
+- Model replies (Kaggle): <https://www.kaggle.com/datasets/muzammalhussain11/agent-memory-poisoning-replies>
+- Model replies (Hugging Face): <https://huggingface.co/datasets/MHkhan50/agent-memory-poisoning-replies>
+
 ## Authors
 
 **Muzammal Hussain**
