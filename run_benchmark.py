@@ -1,6 +1,8 @@
-import argparse, csv, json
+import argparse
+import csv
+import json
 from pathlib import Path
-from collections import defaultdict
+
 from benchmark import POLICIES, generate_episodes, run_policy
 
 OUT = Path("outputs")

@@ -1,6 +1,6 @@
 import unittest
 
-from llm_study.env import POLICIES, VARIANTS, apply_policy, episodes, score
+from llm_study.env import POLICIES, VARIANTS, episodes, score
 
 
 class LLMStudyTest(unittest.TestCase):

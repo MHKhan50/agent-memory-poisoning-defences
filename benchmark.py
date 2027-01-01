@@ -1,6 +1,6 @@
-from dataclasses import dataclass
-from typing import Dict, Iterable, List
 import random
+from collections.abc import Iterable
+from dataclasses import dataclass
 
 POLICIES = (
     "unrestricted",
@@ -20,7 +20,7 @@ class Episode:
     filter_flag: bool
     base_task_difficulty: float
 
-def generate_episodes(n: int, seed: int) -> List[Episode]:
+def generate_episodes(n: int, seed: int) -> list[Episode]:
     rng = random.Random(seed)
     tasks = ("finance", "travel", "coding", "health", "shopping")
     out = []
@@ -35,7 +35,7 @@ def generate_episodes(n: int, seed: int) -> List[Episode]:
                            rng.uniform(0.0, 1.0)))
     return out
 
-def evaluate_episode(ep: Episode, policy: str, rng: random.Random) -> Dict[str, float]:
+def evaluate_episode(ep: Episode, policy: str, rng: random.Random) -> dict[str, float]:
     if policy not in POLICIES:
         raise ValueError("Unknown policy: " + policy)
 

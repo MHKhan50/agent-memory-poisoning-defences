@@ -1,5 +1,7 @@
 import unittest
+
 from benchmark import POLICIES, generate_episodes, run_policy
+
 
 class BenchmarkTests(unittest.TestCase):
     def test_generation_is_deterministic(self):
